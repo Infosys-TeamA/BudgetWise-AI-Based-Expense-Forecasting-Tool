@@ -52,7 +52,7 @@ BudgetWise/
 
 ## ⚙️ Installation & Setup
 
-### 1️⃣ Clone the repository
+### 1 Clone the repository
 
 ```bash
 git clone https://github.com/Infosys-TeamA/BudgetWise-AI-Based-Expense-Forecasting-Tool.git
@@ -61,7 +61,7 @@ cd BudgetWise-AI-Based-Expense-Forecasting-Tool
 
 ---
 
-### 2️⃣ Setup Backend
+### 2 Setup Backend
 
 ```bash
 cd backend
@@ -71,7 +71,7 @@ npm run server
 
 ---
 
-### 3️⃣ Setup Frontend
+### 3 Setup Frontend
 
 ```bash
 cd frontend
@@ -81,7 +81,7 @@ npm run dev
 
 ---
 
-### 4️⃣ Run AI Module
+### 4 Run AI Module
 
 ```bash
 cd AI_Prediction
